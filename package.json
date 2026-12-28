@@ -1,0 +1,28 @@
+{
+  "name": "tallytrove-health-formulas",
+  "version": "1.0.0",
+  "description": "Open-source clinical, longevity, GLP-1, and peptide calculation formulas with peer-reviewed references powering Tally Trove free health calculators.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tallytrove.store/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oleksii-yukhymets/tallytrove-health-formulas.git"
+  },
+  "main": "src/formulas.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "health",
+    "biomarkers",
+    "phenoage",
+    "homa-ir",
+    "hba1c",
+    "gmi",
+    "glp-1",
+    "peptides",
+    "bun-creatinine",
+    "calculators"
+  ]
+}
